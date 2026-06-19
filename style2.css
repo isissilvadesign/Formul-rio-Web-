@@ -1,0 +1,192 @@
+/* --- SEI LÁ --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background:#ff99cc;
+    background-image: url('https://i.pinimg.com/1200x/23/03/47/2303474e6360c05087f88797b2472859.jpg');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- PAINEL DO FORMULÁRIO --- */
+.formulario {
+    background: #07070771;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(255, 253, 253, 0.08);
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*BOTÃO DE SUBMIT*/
+
+button {
+    width: 370px;
+    height: 40px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 3px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.3), rgba(0,0,0,0.1));
+    color: rgb(255, 241, 241);
+    font-size: 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+/*MOLDURA DO FORMULÁRIO*/
+
+.container-camadas {
+    position: relative;
+    width: 100%; /* Ajustado para caber no container pai */
+    margin: 0 auto;
+    display: flex; /* Corrigido de relative para flex */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.png-base {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: calc(100% - 20px);
+    height: calc(100% - 20px);
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.png-transparente {
+    position: absolute;
+    top: 0;
+    right: 10px;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+    transform: scale(1.4);
+}
+
+
+
+/* Container que alinha os cards lado a lado */
+#colecao {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Estilo do Card que será gerado */
+
+/* 🖼️ A MOLDURA DA IMAGEM DENTRO DO CARD */
+.card-img {
+    max-width: 1000px;
+    height: 200px;
+    object-fit: cover; /* Não distorce a imagem enviada por URL */
+    border: 6px solid #ffffff; /* Moldura branca espessa */
+    outline: 1px solid #dcdcdc; /* Linha fina externa para dar acabamento */
+    border-radius: 4px;
+
+    width: 300px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: sans-serif;
+}
+
+.card-titulo {
+    margin-top: 12px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.card-texto {
+    font-size: 0.95rem;
+    color: #666;
+}
+/* --- TEXTOS --- */
+.titulo {
+    color: #af1919;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+#meuFormulario {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #e1e6eb;
+    margin-bottom: 8px;
+}
+
+/* --- CAMPOS DE ENTRADA --- */
+input[type="text"],
+input[type="url"] {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    color: #333333;
+    background-color: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 20px;
+    transition: all 0.2s ease-in-out;
+}
+
+::placeholder {
+    color: #94a3b8;
+}
+
+/* Efeito ao clicar no campo */
+input:focus {
+    background-color: #ffffff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+/* --- BOTÃO --- */
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 8px;
+}
+
+.btn-enviar:hover {
+    background-color: #2563eb;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.btn-enviar:active {
+    transform: scale(0.98);
+}

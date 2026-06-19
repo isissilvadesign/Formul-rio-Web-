@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Formulário</title>
+    <style>
+        .formulario{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin-bottom: 30px;
+        }
+    </style>
+    <script src= 'script2.js' defer></script>
+    <link rel="stylesheet" href="style2.css">
+    
+</head>
+<body>
+    <div class = 'formulario'>
+        <section class="container-camadas">
+            <h2 class = 'titulo'>مرحباً، كيف يمكنني مساعدتك؟</h2>
+
+            <form id="meuFormulario">
+                <label for="titulo">ما اسمك؟</label>                          
+                <input type="text" id="titulo" placeholder="Titulo" required><br>
+                <label for="imagem">Coloque uma imagem que te represente:</label>
+                <input type="url" id="imagem" placeholder="URL da imagem" required><br>
+
+                <label for="descricao">Descrição dessa imagem</label>
+                <input type="text" id="descricao" placeholder="Descreva a imagem adicionada" required><br>
+
+                <label for="paragrafo">Escreva o que você está pensando:</label>
+                <textarea id="paragrafo" placeholder="Diga"></textarea><br>
+            
+            <button type="submit">لإرسال</button>
+            
+            </form>
+        </section>
+    </div>
+
+    
+    <div id="colecao"></div>
+</body>
+</html>
